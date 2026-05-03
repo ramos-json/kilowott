@@ -1,0 +1,12 @@
+backend/data/*.db
+backend/data/*.db-wal
+backend/data/*.db-shm
+backend/.env
+
+frontend/node_modules/
+frontend/dist/
+
+backend/node_modules/
+backend/coverage/
+
+.env
